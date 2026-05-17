@@ -1,0 +1,8 @@
+streamlit
+# This line forces pip to download the lightweight CPU versions
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+Pillow
+numpy
+pandas
